@@ -2,9 +2,9 @@ name: CI Nest-js
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -37,7 +37,7 @@ jobs:
       registry: dockerhub
       dockerhub-namespace: yousef2005
       scan-image: true
-      push: ${{ github.ref_name == 'main' }}
+      push: ${{ github.ref_name == 'master' }}
     secrets:
       DOCKERHUB_USERNAME: ${{ secrets.DOCKERUSERNAME }}
       DOCKERHUB_TOKEN: ${{ secrets.DOCKERPASSWORD }}
