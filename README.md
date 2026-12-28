@@ -1,14 +1,14 @@
-# Courses Platform
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="Courses platform. The backend of a learning site: programs, courses, lessons, enrolment and certificates."/></p>
 
 A full-featured online courses platform built with NestJS, TypeORM, and PostgreSQL.
 
-## Features
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Features
 - User authentication and roles (Student, Instructor, Admin)
 - Course, Program, Lesson, Quiz, Assignment management
 - Enrollment and certificate tracking
 - File uploads for assignments, videos, and images
 
-## Getting Started
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Getting Started
 
 ### Prerequisites
 - Node.js (v20+ recommended)
@@ -48,11 +48,11 @@ docker build -t courses-platform .
 docker run -p 3000:3000 courses-platform
 ```
 
-## Project Structure
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Project Structure
 - `src/` - Main source code
 - `src/modules/` - Feature modules (users, courses, lessons, etc.)
 - `src/migrations/` - Database migrations
 - `uploads/` - Uploaded files
 
-## License
+## <img src="./.github/assets/icon-license.svg" width="30" align="top" alt=""/> License
 MIT
